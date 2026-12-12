@@ -94,6 +94,7 @@
 {"id_":93,"serverId_":93,"kizunaBattleEventType_":"KizunaBattleEvent::Normal","name_":"Vs. Queen","startAt_":1790132400,"endAt_":1790517599},
 {"id_":94,"serverId_":94,"kizunaBattleEventType_":"KizunaBattleEvent::Normal","name_":"Vs. Koala","startAt_":1792551600,"endAt_":1792936799},
 {"id_":95,"serverId_":95,"kizunaBattleEventType_":"KizunaBattleEvent::Normal","name_":"Vs. Ace & Sabo","startAt_":1794970800,"endAt_":1795355999},
-{"id_":96,"serverId_":901,"kizunaBattleEventType_":"KizunaBattleEvent::Normal","name_":"Vs. Sakazuki","startAt_":1584414000,"endAt_":1584932399},
-{"id_":97,"serverId_":10000,"kizunaBattleEventType_":"KizunaBattleEvent::Tutorial","name_":"Trial Kizuna Clash!! Vs. St. Staturn","startAt_":1771902000,"endAt_":2145880799}
+{"id_":96,"serverId_":96,"kizunaBattleEventType_":"KizunaBattleEvent::Normal","name_":"Vs. Vivi & Rebecca","startAt_":1797390000,"endAt_":1797775199},
+{"id_":97,"serverId_":901,"kizunaBattleEventType_":"KizunaBattleEvent::Normal","name_":"Vs. Sakazuki","startAt_":1584414000,"endAt_":1584932399},
+{"id_":98,"serverId_":10000,"kizunaBattleEventType_":"KizunaBattleEvent::Tutorial","name_":"Trial Kizuna Clash!! Vs. St. Staturn","startAt_":1771902000,"endAt_":2145880799}
 ]

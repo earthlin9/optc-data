@@ -86,6 +86,7 @@
 {"id_":85,"serverId_":93,"kizunaBattleEventId_":93},
 {"id_":86,"serverId_":94,"kizunaBattleEventId_":94},
 {"id_":87,"serverId_":95,"kizunaBattleEventId_":95},
-{"id_":88,"serverId_":10000,"kizunaBattleEventId_":10000},
-{"id_":89,"serverId_":9530007,"kizunaBattleEventId_":901}
+{"id_":88,"serverId_":96,"kizunaBattleEventId_":96},
+{"id_":89,"serverId_":10000,"kizunaBattleEventId_":10000},
+{"id_":90,"serverId_":9530007,"kizunaBattleEventId_":901}
 ]

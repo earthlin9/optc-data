@@ -910,8 +910,12 @@
 {"id_":909,"type_":"MstExtraSkillUpCharacter","uniqueId_":1663,"characterId_":16716,"abilityId_":17663,"showExtraAbility_":1,"insertTimestamp_":1792632510,"updateTimestamp_":1792632510},
 {"id_":910,"type_":"MstExtraSkillUpCharacter","uniqueId_":1664,"characterId_":17710,"abilityId_":17711,"showExtraAbility_":0,"insertTimestamp_":1796116101,"updateTimestamp_":1796116101},
 {"id_":911,"type_":"MstExtraSkillUpCharacter","uniqueId_":1665,"characterId_":17711,"abilityId_":17710,"showExtraAbility_":0,"insertTimestamp_":1796116101,"updateTimestamp_":1796116101},
-{"id_":912,"type_":"MstExtraSkillUpCharacter","uniqueId_":1670,"characterId_":12109,"abilityId_":17671,"showExtraAbility_":0,"insertTimestamp_":1794380601,"updateTimestamp_":1794380601},
-{"id_":913,"type_":"MstExtraSkillUpCharacter","uniqueId_":1671,"characterId_":12110,"abilityId_":17671,"showExtraAbility_":0,"insertTimestamp_":1794380601,"updateTimestamp_":1794380601},
-{"id_":914,"type_":"MstExtraSkillUpCharacter","uniqueId_":1672,"characterId_":17671,"abilityId_":12109,"showExtraAbility_":0,"insertTimestamp_":1794380601,"updateTimestamp_":1794380601},
-{"id_":915,"type_":"MstExtraSkillUpCharacter","uniqueId_":8000000,"characterId_":15592,"abilityId_":12256,"showExtraAbility_":1,"insertTimestamp_":1642658585,"updateTimestamp_":1642658585}
+{"id_":912,"type_":"MstExtraSkillUpCharacter","uniqueId_":1666,"characterId_":10964,"abilityId_":17720,"showExtraAbility_":0,"insertTimestamp_":1796714475,"updateTimestamp_":1796714475},
+{"id_":913,"type_":"MstExtraSkillUpCharacter","uniqueId_":1667,"characterId_":10965,"abilityId_":17720,"showExtraAbility_":0,"insertTimestamp_":1796714475,"updateTimestamp_":1796714475},
+{"id_":914,"type_":"MstExtraSkillUpCharacter","uniqueId_":1668,"characterId_":17720,"abilityId_":10964,"showExtraAbility_":0,"insertTimestamp_":1796714475,"updateTimestamp_":1796714475},
+{"id_":915,"type_":"MstExtraSkillUpCharacter","uniqueId_":1669,"characterId_":15965,"abilityId_":17720,"showExtraAbility_":1,"insertTimestamp_":1796714475,"updateTimestamp_":1796714475},
+{"id_":916,"type_":"MstExtraSkillUpCharacter","uniqueId_":1670,"characterId_":12109,"abilityId_":17671,"showExtraAbility_":0,"insertTimestamp_":1794380601,"updateTimestamp_":1794380601},
+{"id_":917,"type_":"MstExtraSkillUpCharacter","uniqueId_":1671,"characterId_":12110,"abilityId_":17671,"showExtraAbility_":0,"insertTimestamp_":1794380601,"updateTimestamp_":1794380601},
+{"id_":918,"type_":"MstExtraSkillUpCharacter","uniqueId_":1672,"characterId_":17671,"abilityId_":12109,"showExtraAbility_":0,"insertTimestamp_":1794380601,"updateTimestamp_":1794380601},
+{"id_":919,"type_":"MstExtraSkillUpCharacter","uniqueId_":8000000,"characterId_":15592,"abilityId_":12256,"showExtraAbility_":1,"insertTimestamp_":1642658585,"updateTimestamp_":1642658585}
 ]
