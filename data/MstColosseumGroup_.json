@@ -1,0 +1,5 @@
+[
+{"id_":1,"type_":"MstColosseumGroup","uniqueId_":1,"areaId_":6000,"eventId_":710001,"title_":"Exhibition","sequence_":1,"insertTimestamp_":1496044491,"updateTimestamp_":1619002960},
+{"id_":2,"type_":"MstColosseumGroup","uniqueId_":2,"areaId_":6001,"eventId_":710001,"title_":"Underground","sequence_":2,"insertTimestamp_":1496044750,"updateTimestamp_":1619002960},
+{"id_":3,"type_":"MstColosseumGroup","uniqueId_":3,"areaId_":6002,"eventId_":710001,"title_":"Chaos","sequence_":3,"insertTimestamp_":1496044750,"updateTimestamp_":1619002960}
+]

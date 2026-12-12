@@ -1,0 +1,6 @@
+[
+{"id_":1,"type_":"MstSkillFilterCategoryMenu","serverId_":1,"sortOrder_":1,"skillFilterMainMenuIds_":[1,2,3,4,5,6,7,8,9,10],"insertTimestamp_":0,"updateTimestamp_":1796117306},
+{"id_":2,"type_":"MstSkillFilterCategoryMenu","serverId_":3,"sortOrder_":3,"skillFilterMainMenuIds_":[304,305,306,307,301,302,303,308],"insertTimestamp_":0,"updateTimestamp_":1796117306},
+{"id_":3,"type_":"MstSkillFilterCategoryMenu","serverId_":4,"sortOrder_":4,"skillFilterMainMenuIds_":[401,402,403,404,405],"insertTimestamp_":0,"updateTimestamp_":1796117306},
+{"id_":4,"type_":"MstSkillFilterCategoryMenu","serverId_":5,"sortOrder_":5,"skillFilterMainMenuIds_":[504,505,506,507,508,509,510,501,502,503,511,512],"insertTimestamp_":0,"updateTimestamp_":1796117306}
+]

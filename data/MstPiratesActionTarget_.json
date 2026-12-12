@@ -1,0 +1,8 @@
+[
+{"id_":1,"type_":"MstPiratesActionTarget","targetType_":1,"description_":"Targets enemies with low remaining HP"},
+{"id_":2,"type_":"MstPiratesActionTarget","targetType_":2,"description_":"Targets enemies with high remaining HP"},
+{"id_":3,"type_":"MstPiratesActionTarget","targetType_":3,"description_":"Targets closest enemies"},
+{"id_":4,"type_":"MstPiratesActionTarget","targetType_":4,"description_":"Targets enemies with high ATK"},
+{"id_":5,"type_":"MstPiratesActionTarget","targetType_":5,"description_":"Targets enemies with high DEF"},
+{"id_":6,"type_":"MstPiratesActionTarget","targetType_":6,"description_":"Targets enemies with high SPD"}
+]
