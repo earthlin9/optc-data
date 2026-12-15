@@ -34,12 +34,17 @@ game does.
 
 | Path | What |
 |---|---|
-| `data/<Table>.json` | One game table: a JSON array, one row per line, sorted by its key. Table and column names are the game's own. |
+| `data/<Table>.json` | One game table: a JSON array, one row per line, sorted by the game's own key (`serverId_`, `uniqueId_`, `questId_`...). Table and column names are the game's own. |
 | `data/<Table>/<NNN>.json` | A table too big for one file, in parts. Read them in order. |
 | `version.json` | The game's master data version and app version, and each table's row count. |
 
 Text columns that hold JSON (rules, buffs, drop lists) are written as JSON objects,
 not strings. Times are unix seconds.
+
+Two columns are left out because they change on rows the game didn't touch: `id_`,
+the client's own row number (it shifts when rows are added, and no table refers to
+it), and `updateTimestamp_`, which the game rewrites in bulk. Without them, each
+commit shows only what the update really changed.
 
 ## Joining tables
 

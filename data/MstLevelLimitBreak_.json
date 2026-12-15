@@ -1,7 +1,7 @@
 [
-{"id_":1,"type_":"MstLevelLimitBreak","serverId_":1,"step_":1,"compositionCount_":1,"maxLevel_":105,"startAt_":1609470000},
-{"id_":2,"type_":"MstLevelLimitBreak","serverId_":2,"step_":2,"compositionCount_":2,"maxLevel_":110,"startAt_":1609470000},
-{"id_":3,"type_":"MstLevelLimitBreak","serverId_":3,"step_":3,"compositionCount_":4,"maxLevel_":120,"startAt_":1609470000},
-{"id_":4,"type_":"MstLevelLimitBreak","serverId_":4,"step_":4,"compositionCount_":6,"maxLevel_":130,"startAt_":1609470000},
-{"id_":5,"type_":"MstLevelLimitBreak","serverId_":5,"step_":5,"compositionCount_":9,"maxLevel_":150,"startAt_":1609470000}
+{"type_":"MstLevelLimitBreak","serverId_":1,"step_":1,"compositionCount_":1,"maxLevel_":105,"startAt_":1609470000},
+{"type_":"MstLevelLimitBreak","serverId_":2,"step_":2,"compositionCount_":2,"maxLevel_":110,"startAt_":1609470000},
+{"type_":"MstLevelLimitBreak","serverId_":3,"step_":3,"compositionCount_":4,"maxLevel_":120,"startAt_":1609470000},
+{"type_":"MstLevelLimitBreak","serverId_":4,"step_":4,"compositionCount_":6,"maxLevel_":130,"startAt_":1609470000},
+{"type_":"MstLevelLimitBreak","serverId_":5,"step_":5,"compositionCount_":9,"maxLevel_":150,"startAt_":1609470000}
 ]
