@@ -1396,6 +1396,7 @@
 {"type_":"MstCharacterLevelLimitBreak","serverId_":1677,"characterLevelLimitBreakType_":"CharacterLevelLimitBreak::PiratesActiveSkill","characterId_":17720,"step_":4,"skillReplaceJson_":{"id":17720002},"startAt_":1672542000},
 {"type_":"MstCharacterLevelLimitBreak","serverId_":1678,"characterLevelLimitBreakType_":"CharacterLevelLimitBreak::PiratesPassiveSkill","characterId_":17720,"step_":2,"skillReplaceJson_":{"id":17720002},"startAt_":1672542000},
 {"type_":"MstCharacterLevelLimitBreak","serverId_":1679,"characterLevelLimitBreakType_":"CharacterLevelLimitBreak::PiratesAbility","characterId_":17720,"step_":5,"skillReplaceJson_":{"id":20196},"startAt_":1672542000},
+{"type_":"MstCharacterLevelLimitBreak","serverId_":1680,"characterLevelLimitBreakType_":"CharacterLevelLimitBreak::PiratesSuperActiveSkill","characterId_":17754,"step_":5,"skillReplaceJson_":{"id":17754002},"startAt_":1672542000},
 {"type_":"MstCharacterLevelLimitBreak","serverId_":13233001,"characterLevelLimitBreakType_":"CharacterLevelLimitBreak::PiratesSuperActiveSkill","characterId_":13233,"step_":5,"skillReplaceJson_":{"id":13233001},"startAt_":1672542000},
 {"type_":"MstCharacterLevelLimitBreak","serverId_":14101001,"characterLevelLimitBreakType_":"CharacterLevelLimitBreak::PiratesSuperActiveSkill","characterId_":14101,"step_":5,"skillReplaceJson_":{"id":14101001},"startAt_":1672542000}
 ]

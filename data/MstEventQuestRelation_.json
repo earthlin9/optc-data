@@ -1978,6 +1978,8 @@
 {"type_":"MstEventQuestRelation","eventId_":350396,"areaId_":5000,"questId_":350449,"enable_":1,"insertTimestamp_":1787192970},
 {"type_":"MstEventQuestRelation","eventId_":350397,"areaId_":5000,"questId_":350450,"enable_":1,"insertTimestamp_":1792632522},
 {"type_":"MstEventQuestRelation","eventId_":350398,"areaId_":5000,"questId_":350451,"enable_":1,"insertTimestamp_":1793776483},
+{"type_":"MstEventQuestRelation","eventId_":350399,"areaId_":5000,"questId_":350452,"enable_":1,"insertTimestamp_":1797381434},
+{"type_":"MstEventQuestRelation","eventId_":350399,"areaId_":5000,"questId_":350453,"enable_":1,"insertTimestamp_":1797381434},
 {"type_":"MstEventQuestRelation","eventId_":499980,"areaId_":5000,"questId_":360001,"enable_":1,"insertTimestamp_":1576224952},
 {"type_":"MstEventQuestRelation","eventId_":499981,"areaId_":5000,"questId_":360002,"enable_":1,"insertTimestamp_":1576224952},
 {"type_":"MstEventQuestRelation","eventId_":499982,"areaId_":5000,"questId_":360003,"enable_":1,"insertTimestamp_":1576224952},

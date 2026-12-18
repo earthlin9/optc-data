@@ -75,6 +75,7 @@
 {"type_":"MstCharacterTag","serverId_":1074,"name_":"Elegia Kingdom","searchWord_":"Elegia Kingdom","description_":"","category_":1,"priority_":99415},
 {"type_":"MstCharacterTag","serverId_":1075,"name_":"Impostor Straw Hat Pirates","searchWord_":"Impostor Straw Hat Pirates","description_":"","category_":1,"priority_":99363},
 {"type_":"MstCharacterTag","serverId_":1076,"name_":"New Giant Pirate Crew","searchWord_":"New Giant Pirate Crew","description_":"","category_":1,"priority_":99761},
+{"type_":"MstCharacterTag","serverId_":1077,"name_":"Skypiea","searchWord_":"Skypiea","description_":"","category_":1,"priority_":99350},
 {"type_":"MstCharacterTag","serverId_":1078,"name_":"House of Lambs","searchWord_":"House of Lambs","description_":"","category_":1,"priority_":99340},
 {"type_":"MstCharacterTag","serverId_":2001,"name_":"East Blue Arc","searchWord_":"East Blue Arc","description_":"","category_":4,"priority_":69990},
 {"type_":"MstCharacterTag","serverId_":2002,"name_":"Alabasta Arc","searchWord_":"Alabasta Arc","description_":"","category_":4,"priority_":69980},
