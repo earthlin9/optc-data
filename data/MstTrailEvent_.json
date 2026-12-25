@@ -42,5 +42,6 @@
 {"serverId_":44000000,"trailEventType_":"TrailEvent::Normal","name_":"Pirate King Adventures Vs. Loki","startAt_":1788145200,"endAt_":1790517599},
 {"serverId_":44100000,"trailEventType_":"TrailEvent::Normal","name_":"Pirate King Adventures Vs. Crocodile","startAt_":1790564400,"endAt_":1792936799},
 {"serverId_":44200000,"trailEventType_":"TrailEvent::Normal","name_":"Pirate King Adventures Vs. Mr. Ya","startAt_":1793070000,"endAt_":1795355999},
-{"serverId_":44300000,"trailEventType_":"TrailEvent::Normal","name_":"Pirate King Adventures Vs. Saintess Gunko","startAt_":1795402800,"endAt_":1798379999}
+{"serverId_":44300000,"trailEventType_":"TrailEvent::Normal","name_":"Pirate King Adventures Vs. Saintess Gunko","startAt_":1795402800,"endAt_":1798379999},
+{"serverId_":44400000,"trailEventType_":"TrailEvent::Normal","name_":"Pirate King Adventures Vs. Rayleigh","startAt_":1798426800,"endAt_":1800799199}
 ]

@@ -1163,6 +1163,8 @@
 {"type_":"MstCharacterGroup","serverId_":1175,"name_":"Saint Shepherd Sommers","subName_":"Saint Shepherd Sommers, St. Sommers","stackable_":0,"insertTimestamp_":1793776481},
 {"type_":"MstCharacterGroup","serverId_":1176,"name_":"Ronja","subName_":"Ronja","stackable_":0,"insertTimestamp_":1795064589},
 {"type_":"MstCharacterGroup","serverId_":1177,"name_":"Hajrudin & Stansen","subName_":"Hajrudin, Stansen, Hajrudin & Stansen","stackable_":0,"insertTimestamp_":1796116104},
+{"type_":"MstCharacterGroup","serverId_":1179,"name_":"St. Shamrock & St. Gunko","subName_":"St. Shamrock, St. Gunko, St. Shamrock & St. Gunko","stackable_":0,"insertTimestamp_":1798024177},
+{"type_":"MstCharacterGroup","serverId_":1180,"name_":"St. Killingham & St. Sommers","subName_":"St. Killingham, St. Rimoshifu Killingham, St. Sommers, St. Shepherd Sommers, St. Killingham & St. Sommers","stackable_":0,"insertTimestamp_":1798024177},
 {"type_":"MstCharacterGroup","serverId_":7001,"name_":"Forbidden Tome","subName_":"ひでんのしょ","stackable_":1,"insertTimestamp_":1496044509},
 {"type_":"MstCharacterGroup","serverId_":9001,"name_":"Frieza Soldier","subName_":"ふりーざへい","stackable_":0,"insertTimestamp_":1496044819},
 {"type_":"MstCharacterGroup","serverId_":9002,"name_":"Frieza","subName_":"","stackable_":0,"insertTimestamp_":1496044819},

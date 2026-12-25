@@ -196,5 +196,14 @@
 {"assaultRumbleBossId_":65,"piratesNpcUserId_":66503},
 {"assaultRumbleBossId_":66,"piratesNpcUserId_":66601},
 {"assaultRumbleBossId_":66,"piratesNpcUserId_":66602},
-{"assaultRumbleBossId_":66,"piratesNpcUserId_":66603}
+{"assaultRumbleBossId_":66,"piratesNpcUserId_":66603},
+{"assaultRumbleBossId_":67,"piratesNpcUserId_":66701},
+{"assaultRumbleBossId_":67,"piratesNpcUserId_":66702},
+{"assaultRumbleBossId_":67,"piratesNpcUserId_":66703},
+{"assaultRumbleBossId_":68,"piratesNpcUserId_":66801},
+{"assaultRumbleBossId_":68,"piratesNpcUserId_":66802},
+{"assaultRumbleBossId_":68,"piratesNpcUserId_":66803},
+{"assaultRumbleBossId_":69,"piratesNpcUserId_":66901},
+{"assaultRumbleBossId_":69,"piratesNpcUserId_":66902},
+{"assaultRumbleBossId_":69,"piratesNpcUserId_":66903}
 ]

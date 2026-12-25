@@ -20,5 +20,6 @@
 {"serverId_":19,"startAt_":1788145200,"endAt_":1788523199,"assaultRumbleBossIdSequencesJson_":[55,56,57]},
 {"serverId_":20,"startAt_":1790564400,"endAt_":1790942399,"assaultRumbleBossIdSequencesJson_":[58,59,60]},
 {"serverId_":21,"startAt_":1793070000,"endAt_":1793447999,"assaultRumbleBossIdSequencesJson_":[61,62,63]},
-{"serverId_":22,"startAt_":1795402800,"endAt_":1795780799,"assaultRumbleBossIdSequencesJson_":[64,65,66]}
+{"serverId_":22,"startAt_":1795402800,"endAt_":1795780799,"assaultRumbleBossIdSequencesJson_":[64,65,66]},
+{"serverId_":23,"startAt_":1798426800,"endAt_":1798804799,"assaultRumbleBossIdSequencesJson_":[67,68,69]}
 ]

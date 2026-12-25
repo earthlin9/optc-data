@@ -1,58 +1,58 @@
 {
   "game": "ONE PIECE Treasure Cruise (Global)",
-  "master_version": 4616,
+  "master_version": 4626,
   "app_version": "16.2.3",
   "tables": {
     "MstAbility_": {
-      "rows": 3655
+      "rows": 3664
     },
     "MstAreaBonus_": {
       "rows": 68
     },
     "MstArea_": {
-      "rows": 72
+      "rows": 73
     },
     "MstAssaultRumbleEnemyDeck_": {
-      "rows": 198
+      "rows": 207
     },
     "MstAssaultRumbleEventRankReward_": {
-      "rows": 1516
+      "rows": 1589
     },
     "MstAssaultRumbleEvent_": {
-      "rows": 22
+      "rows": 23
     },
     "MstBonusEventSchedule_": {
-      "rows": 4157
+      "rows": 4159
     },
     "MstBonusEvent_": {
-      "rows": 42
+      "rows": 43
     },
     "MstChangeSkill_": {
-      "rows": 132
+      "rows": 134
     },
     "MstCharacterCategory_": {
       "rows": 14
     },
     "MstCharacterGroupMapping_": {
-      "rows": 1547
+      "rows": 1552
     },
     "MstCharacterGroup_": {
-      "rows": 1335
+      "rows": 1337
     },
     "MstCharacterLevelLimitBreak_": {
-      "rows": 1400
+      "rows": 1401
     },
     "MstCharacterSpeech_": {
-      "rows": 4708
+      "rows": 4718
     },
     "MstCharacterTagRelation_": {
-      "rows": 5797
+      "rows": 5854
     },
     "MstCharacterTag_": {
       "rows": 131
     },
     "MstCharacter_": {
-      "rows": 6821
+      "rows": 6835
     },
     "MstChatStamp_": {
       "rows": 38
@@ -67,13 +67,13 @@
       "rows": 28
     },
     "MstEventQuestRelation_": {
-      "rows": 4291
+      "rows": 4297
     },
     "MstEventSchedule_": {
-      "rows": 3163
+      "rows": 3167
     },
     "MstEvent_": {
-      "rows": 2893
+      "rows": 2897
     },
     "MstEvolutionMaterial_": {
       "rows": 7945
@@ -82,25 +82,25 @@
       "rows": 1855
     },
     "MstExceedCharacterTypeSkill_": {
-      "rows": 120
+      "rows": 121
     },
     "MstExceedTrademarkSkill_": {
       "rows": 181
     },
     "MstExtraExceedSkill_": {
-      "rows": 63
+      "rows": 66
     },
     "MstExtraSkillUpCharacter_": {
       "rows": 919
     },
     "MstGachaStepBonus_": {
-      "rows": 1130
+      "rows": 1207
     },
     "MstGashaGroup_": {
-      "rows": 16166
+      "rows": 16426
     },
     "MstGasha_": {
-      "rows": 5173
+      "rows": 5236
     },
     "MstKizunaBattleEventAllianceMissionReward_": {
       "rows": 1404
@@ -124,7 +124,7 @@
       "rows": 90
     },
     "MstLeaderSkill_": {
-      "rows": 5470
+      "rows": 5480
     },
     "MstLevelLimitBreak_": {
       "rows": 5
@@ -133,13 +133,13 @@
       "rows": 441
     },
     "MstLimitBreakMaterial_": {
-      "rows": 209447
+      "rows": 210753
     },
     "MstLimitBreakRecipe_": {
-      "rows": 58643
+      "rows": 58978
     },
     "MstLimitBreak_": {
-      "rows": 58643
+      "rows": 58978
     },
     "MstMapGameEvent_": {
       "rows": 113
@@ -160,19 +160,19 @@
       "rows": 41
     },
     "MstMemberSkill_": {
-      "rows": 4178
+      "rows": 4200
     },
     "MstPiratesAbility_": {
-      "rows": 658
+      "rows": 665
     },
     "MstPiratesActionTarget_": {
       "rows": 6
     },
     "MstPiratesActiveSkillEffect_": {
-      "rows": 19190
+      "rows": 19290
     },
     "MstPiratesActiveSkill_": {
-      "rows": 1921
+      "rows": 1931
     },
     "MstPiratesArenaStage_": {
       "rows": 375
@@ -184,10 +184,10 @@
       "rows": 24
     },
     "MstPiratesGpAbilityEffect_": {
-      "rows": 720
+      "rows": 735
     },
     "MstPiratesGpAbility_": {
-      "rows": 144
+      "rows": 147
     },
     "MstPiratesGrade_": {
       "rows": 21
@@ -199,43 +199,43 @@
       "rows": 16
     },
     "MstPiratesNpcUser_": {
-      "rows": 198
+      "rows": 207
     },
     "MstPiratesPassiveSkillEffect_": {
-      "rows": 8250
+      "rows": 8300
     },
     "MstPiratesPassiveSkill_": {
-      "rows": 1651
+      "rows": 1661
     },
     "MstPiratesSkillLevel_": {
       "rows": 65
     },
     "MstPiratesSuperActiveSkill_": {
-      "rows": 173
+      "rows": 176
     },
     "MstPotentialSkillEffect_": {
-      "rows": 23850
+      "rows": 23975
     },
     "MstPotentialSkillGroup_": {
       "rows": 27
     },
     "MstPotentialSkill_": {
-      "rows": 4772
+      "rows": 4797
     },
     "MstPrizeExchangeConstraint_": {
-      "rows": 16176
+      "rows": 16378
     },
     "MstPrizeExchange_": {
-      "rows": 16176
+      "rows": 16378
     },
     "MstQuestInformation_": {
-      "rows": 8987
+      "rows": 9007
     },
     "MstQuest_": {
-      "rows": 8990
+      "rows": 9010
     },
     "MstRecommendedGachaCharacter_": {
-      "rows": 4346
+      "rows": 4406
     },
     "MstShipEffectSchedule_": {
       "rows": 50
@@ -259,16 +259,16 @@
       "rows": 257
     },
     "MstSupportSkillEffect_": {
-      "rows": 10870
+      "rows": 10905
     },
     "MstSupportSkill_": {
-      "rows": 2174
+      "rows": 2181
     },
     "MstTrailEventBossReward_": {
-      "rows": 5598
+      "rows": 5733
     },
     "MstTrailEvent_": {
-      "rows": 44
+      "rows": 45
     },
     "MstVersusSkillCondition_": {
       "rows": 30
